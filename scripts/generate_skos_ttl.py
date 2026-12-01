@@ -297,7 +297,7 @@ def genereer() -> str:
         "    a owl:Ontology ;",
         '    rdfs:label "ArchiMate SKOS-annotaties"@nl , "ArchiMate SKOS annotations"@en ;',
         '    dcterms:source "BegrippenXL-begrippenkader ArchiMate (www.begrippenxl.nl/archimate)" ;',
-        '    owl:versionInfo "0.4.0-concept" .',
+        '    owl:versionInfo "0.5.0-concept" .',
         "",
     ]
 

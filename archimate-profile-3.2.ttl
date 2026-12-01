@@ -22,7 +22,7 @@
     a owl:Ontology ;
     rdfs:label "ArchiMate 3.2-profiel"@nl , "ArchiMate 3.2 profile"@en ;
     owl:imports <https://w3id.org/archimate> ;
-    owl:versionInfo "0.4.0-concept" .
+    owl:versionInfo "0.5.0-concept" .
 
 # --- Bedrijfslaag: opgegaan in laag-generieke typen ---
 
@@ -133,7 +133,7 @@ am:Constraint a owl:Class ;
 # --- Gedeprecieerd in 4.0 ---
 
 am:BusinessInteraction a owl:Class ;
-    rdfs:subClassOf am:Process ;
+    rdfs:subClassOf am:Process , am:CollectiveBehaviorElement ;
     am:defaultLayer am:BusinessLayer ;
     owl:deprecated true ;
     dcterms:isReplacedBy am:Process ;
@@ -141,14 +141,14 @@ am:BusinessInteraction a owl:Class ;
     rdfs:comment "Interactie is in 4.0 geschrapt: collectief gedrag modelleer je als Process of Function toegewezen aan een Collaboration."@nl , "Interaction was removed in 4.0: model collective behavior as a Process or Function assigned to a Collaboration."@en .
 
 am:ApplicationInteraction a owl:Class ;
-    rdfs:subClassOf am:Process ;
+    rdfs:subClassOf am:Process , am:CollectiveBehaviorElement ;
     am:defaultLayer am:ApplicationLayer ;
     owl:deprecated true ;
     dcterms:isReplacedBy am:Process ;
     rdfs:label "Applicatie-interactie (gedeprecieerd)"@nl , "Application interaction (deprecated)"@en .
 
 am:TechnologyInteraction a owl:Class ;
-    rdfs:subClassOf am:Process ;
+    rdfs:subClassOf am:Process , am:CollectiveBehaviorElement ;
     am:defaultLayer am:TechnologyLayer ;
     owl:deprecated true ;
     dcterms:isReplacedBy am:Process ;

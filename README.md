@@ -8,7 +8,7 @@ blog post explains the reasoning.
 
 *Nederlandse versie: [README.nl.md](README.nl.md).*
 
-Status: **0.4.0-concept**. Everything here is a discussion piece for the
+Status: **0.5.0-concept**. Everything here is a discussion piece for the
 "ArchiMate in RDF" working group, not a standard. ArchiMate is a registered
 trademark of The Open Group; this is not a publication of The Open Group.
 

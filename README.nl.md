@@ -8,7 +8,7 @@ blogpost legt de afwegingen uit.
 
 *English version: [README.md](README.md).*
 
-Status: **0.4.0-concept**. Alles hier is een discussiestuk voor de
+Status: **0.5.0-concept**. Alles hier is een discussiestuk voor de
 werkgroep "ArchiMate in RDF", geen standaard. ArchiMate is een
 geregistreerd merk van The Open Group; dit is geen publicatie van The Open
 Group.

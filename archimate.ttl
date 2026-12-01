@@ -42,7 +42,7 @@
     dcterms:description "OWL-representatie van de ArchiMate 4.0-specificatie (The Open Group, C260). Conceptversie, opgesteld als voorstel voor een gezamenlijke open ArchiMate-ontologie."@nl , "OWL representation of the ArchiMate 4.0 Specification (The Open Group, C260). Draft version, written as a proposal for a shared open ArchiMate ontology."@en ;
     dcterms:source "ArchiMate 4 Specification, The Open Group, C260" ;
     dcterms:license <https://www.apache.org/licenses/LICENSE-2.0> ;
-    owl:versionInfo "0.4.0-concept" ;
+    owl:versionInfo "0.5.0-concept" ;
     rdfs:comment "ArchiMate is een geregistreerd merk van The Open Group. Deze ontologie is geen publicatie van The Open Group."@nl , "ArchiMate is a registered trademark of The Open Group. This ontology is not a publication of The Open Group."@en .
 
 #################################################################
@@ -106,6 +106,63 @@ am:CompositeElement a owl:Class ;
     rdfs:subClassOf am:Element ;
     rdfs:label "Samengesteld element"@nl , "Composite element"@en ;
     rdfs:comment "Aggregeert of groepeert concepten uit meerdere aspecten en lagen: grouping, location, product, plateau."@nl , "Aggregates or groups concepts from multiple aspects and layers: grouping, location, product, plateau."@en .
+
+am:Aspect a owl:Class ;
+    rdfs:label "Aspect"@nl , "Aspect"@en ;
+    rdfs:comment "Een indeling van elementtypen naar wat ze zijn: actieve structuur, gedrag, passieve structuur, motivatie of samengesteld. De aspecten zijn de klassen am:ActiveStructureElement, am:BehaviorElement, am:PassiveStructureElement, am:MotivationElement en am:CompositeElement; elk daarvan is een exemplaar van am:Aspect (punning)."@nl , "A classification of element types by what they are: active structure, behavior, passive structure, motivation, or composite. The aspects are the classes am:ActiveStructureElement, am:BehaviorElement, am:PassiveStructureElement, am:MotivationElement, and am:CompositeElement; each is an instance of am:Aspect (punning)."@en .
+
+am:ActiveStructureElement a am:Aspect .
+am:BehaviorElement a am:Aspect .
+am:PassiveStructureElement a am:Aspect .
+am:MotivationElement a am:Aspect .
+am:CompositeElement a am:Aspect .
+
+# --- Intern en extern (generiek metamodel) ---
+# Het generieke metamodel deelt actieve structuur en gedrag in naar intern
+# en extern. In 4.0 is een interface het externe actieve structuurelement en
+# een dienst het externe gedragselement. Collectief gedrag (interactie) is
+# alleen 3.2; zie het 3.2-profiel.
+
+am:InternalActiveStructureElement a owl:Class ;
+    rdfs:subClassOf am:ActiveStructureElement ;
+    rdfs:label "Intern actief structuurelement"@nl , "Internal active structure element"@en ;
+    rdfs:comment "Voert gedrag uit: actoren, rollen, samenwerkingen, componenten, knooppunten."@nl , "Performs behavior: actors, roles, collaborations, components, nodes."@en .
+
+am:ExternalActiveStructureElement a owl:Class ;
+    rdfs:subClassOf am:ActiveStructureElement ;
+    rdfs:label "Extern actief structuurelement"@nl , "External active structure element"@en ;
+    rdfs:comment "Een toegangspunt waarlangs gedrag beschikbaar is: een interface."@nl , "An access point through which behavior is made available: an interface."@en .
+
+am:InternalBehaviorElement a owl:Class ;
+    rdfs:subClassOf am:BehaviorElement ;
+    rdfs:label "Intern gedragselement"@nl , "Internal behavior element"@en ;
+    rdfs:comment "Gedrag dat een intern actief structuurelement uitvoert: processen en functies."@nl , "Behavior performed by an internal active structure element: processes and functions."@en .
+
+am:ExternalBehaviorElement a owl:Class ;
+    rdfs:subClassOf am:BehaviorElement ;
+    rdfs:label "Extern gedragselement"@nl , "External behavior element"@en ;
+    rdfs:comment "Gedrag dat naar buiten beschikbaar is: een dienst."@nl , "Behavior made available to the environment: a service."@en .
+
+am:CollectiveBehaviorElement a owl:Class ;
+    rdfs:subClassOf am:InternalBehaviorElement ;
+    rdfs:label "Collectief gedragselement"@nl , "Collective behavior element"@en ;
+    rdfs:comment "Gedrag dat twee of meer actieve structuurelementen samen uitvoeren (in 3.2 een interactie). In 4.0 vervallen: collectief gedrag is een Process of Function toegewezen aan een Collaboration."@nl , "Behavior performed collectively by two or more active structure elements (an interaction in 3.2). Removed in 4.0: collective behavior is a Process or Function assigned to a Collaboration."@en .
+
+am:Function rdfs:subClassOf am:InternalBehaviorElement .
+am:Process rdfs:subClassOf am:InternalBehaviorElement .
+am:Service rdfs:subClassOf am:ExternalBehaviorElement .
+am:Role rdfs:subClassOf am:InternalActiveStructureElement .
+am:Collaboration rdfs:subClassOf am:InternalActiveStructureElement .
+am:BusinessActor rdfs:subClassOf am:InternalActiveStructureElement .
+am:ApplicationComponent rdfs:subClassOf am:InternalActiveStructureElement .
+am:Node rdfs:subClassOf am:InternalActiveStructureElement .
+am:Device rdfs:subClassOf am:InternalActiveStructureElement .
+am:SystemSoftware rdfs:subClassOf am:InternalActiveStructureElement .
+am:Equipment rdfs:subClassOf am:InternalActiveStructureElement .
+am:Facility rdfs:subClassOf am:InternalActiveStructureElement .
+am:BusinessInterface rdfs:subClassOf am:ExternalActiveStructureElement .
+am:ApplicationInterface rdfs:subClassOf am:ExternalActiveStructureElement .
+am:TechnologyInterface rdfs:subClassOf am:ExternalActiveStructureElement .
 
 #################################################################
 # 3. Laag-as
@@ -461,6 +518,24 @@ am:identifier a owl:DatatypeProperty ;
     rdfs:range xsd:string ;
     rdfs:label "identifier"@nl , "identifier"@en ;
     rdfs:comment "Het id uit het Model Exchange Format. Nodig voor een verliesvrije round-trip (principe P5) en om samengeklapte parallelle relaties terug te vinden."@nl , "The id from the Model Exchange Format. Needed for a lossless round-trip (principle P5) and to recover collapsed parallel relationships."@en .
+
+am:Property a owl:Class ;
+    rdfs:label "Eigenschap"@nl , "Property"@en ;
+    rdfs:comment "Een eigenschap met een naam en een waarde aan een concept, view of model (properties in het Model Exchange Format). De naam staat in am:propertyKey, de waarde in am:propertyValue."@nl , "A property with a name and a value attached to a concept, view, or model (properties in the Model Exchange Format). The name is in am:propertyKey, the value in am:propertyValue."@en .
+
+am:property a owl:ObjectProperty ;
+    rdfs:range am:Property ;
+    rdfs:label "eigenschap"@nl , "property"@en ;
+    rdfs:comment "Een eigenschap van dit concept, deze view of dit model."@nl , "A property of this concept, view, or model."@en .
+
+am:propertyKey a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain am:Property ;
+    rdfs:label "naam van de eigenschap"@nl , "property key"@en .
+
+am:propertyValue a owl:DatatypeProperty ;
+    rdfs:domain am:Property ;
+    rdfs:label "waarde van de eigenschap"@nl , "property value"@en ;
+    rdfs:comment "Een waarde per taal mag (language-tagged literal)."@nl , "One value per language is allowed (language-tagged literal)."@en .
 
 am:accessType a owl:ObjectProperty ;
     rdfs:domain am:Access ;

@@ -3,6 +3,31 @@
 All notable changes to this ontology. Versions follow `owl:versionInfo` in every
 module; the namespace `https://w3id.org/archimate#` stays the same.
 
+## 0.5.0-concept (2026-12-01)
+
+Added, in the core (`archimate.ttl`), the generic metamodel concepts that the
+shared concept inventory of the ArchiMate RDF community lists and that this
+ontology did not declare yet (archimate-rdf-community/discussions#10):
+
+* `am:Aspect`: the classification of element types by aspect. The five aspect
+  classes (`am:ActiveStructureElement`, `am:BehaviorElement`,
+  `am:PassiveStructureElement`, `am:MotivationElement`, `am:CompositeElement`)
+  are now also instances of `am:Aspect` (punning).
+* `am:InternalActiveStructureElement` and `am:ExternalActiveStructureElement`,
+  with the actors, roles, collaborations, components, nodes, devices, system
+  software, equipment and facilities as internal, and the interfaces as
+  external.
+* `am:InternalBehaviorElement` and `am:ExternalBehaviorElement`, with
+  `am:Process` and `am:Function` as internal and `am:Service` as external.
+* `am:CollectiveBehaviorElement`: interaction in 3.2. The three deprecated
+  interactions in the 3.2 profile are now also subclasses of it.
+* `am:Property`, `am:property`, `am:propertyKey`, `am:propertyValue`: a property
+  with a name and a value on a concept, view or model (the `properties` of the
+  Model Exchange Format).
+
+No existing IRI changed. Validation results on the example models are the same
+as in 0.4.0.
+
 ## 0.4.0-concept (2026-11-15)
 
 Added, in the views module (`archimate-views.ttl`, `https://w3id.org/archimate/views`):
