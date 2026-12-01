@@ -246,6 +246,28 @@ EXTRA = {
     "ImplementationLayer": (
         "De implementatie- en migratielaag beschrijft de verandering: werkpakketten, op te leveren resultaten en plateaus.",
         "The implementation and migration layer describes change: work packages, deliverables, and plateaus."),
+    # 0.5.0: generieke metamodelbegrippen uit de gezamenlijke begrippenlijst.
+    "Aspect": (
+        "Een aspect deelt elementtypen in naar wat ze zijn: actieve structuur, gedrag, passieve structuur, motivatie of samengesteld.",
+        "An aspect classifies element types by what they are: active structure, behavior, passive structure, motivation, or composite."),
+    "InternalActiveStructureElement": (
+        "Een intern actief structuurelement voert gedrag uit, zoals een actor, rol, component of knooppunt.",
+        "An internal active structure element performs behavior, such as an actor, role, component, or node."),
+    "ExternalActiveStructureElement": (
+        "Een extern actief structuurelement is een toegangspunt waarlangs gedrag beschikbaar is: een interface.",
+        "An external active structure element is an access point through which behavior is made available: an interface."),
+    "InternalBehaviorElement": (
+        "Een intern gedragselement is gedrag dat een intern actief structuurelement uitvoert, zoals een proces of functie.",
+        "An internal behavior element is behavior performed by an internal active structure element, such as a process or function."),
+    "ExternalBehaviorElement": (
+        "Een extern gedragselement is gedrag dat naar buiten beschikbaar is: een dienst.",
+        "An external behavior element is behavior made available to the environment: a service."),
+    "CollectiveBehaviorElement": (
+        "Een collectief gedragselement is gedrag dat twee of meer actieve structuurelementen samen uitvoeren (in 3.2 een interactie).",
+        "A collective behavior element is behavior performed collectively by two or more active structure elements (an interaction in 3.2)."),
+    "Property": (
+        "Een eigenschap is een naam met een waarde aan een concept, view of model.",
+        "A property is a name with a value attached to a concept, view, or model."),
 }
 
 # Slotalinea's die in vrijwel elke bron-toelichting staan en niets toevoegen.

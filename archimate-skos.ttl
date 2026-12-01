@@ -8,7 +8,7 @@
 # GEGENEREERD BESTAND; niet met de hand bewerken.
 # Bron: sources/begrippenxl-archimate.ttl (BegrippenXL-begrippenkader ArchiMate, 2023)
 # Generator: scripts/generate_skos_ttl.py
-# 106 klassen geannoteerd; overgeslagen (geen tegenhanger): ExternalActiveStructureElement, ExternalBehaviorElement, InternalActiveStructureElement, InternalBehaviorElement, StrategyBehaviorElement, StructureElement.
+# 113 klassen geannoteerd; overgeslagen (geen tegenhanger): ExternalActiveStructureElement, ExternalBehaviorElement, InternalActiveStructureElement, InternalBehaviorElement, StrategyBehaviorElement, StructureElement.
 #
 # SKOS-annotatiemodule. De Nederlandse definities zijn gecureerd in
 # de generator (spec-conform); de bron levert de Engelse
@@ -604,6 +604,10 @@ am:ApplicationLayer
     skos:definition "De applicatielaag beschrijft de applicaties die de bedrijfslaag met applicatiediensten ondersteunen."@nl ;
     skos:definition "The application layer describes the applications that support the business layer with application services."@en .
 
+am:Aspect
+    skos:definition "Een aspect deelt elementtypen in naar wat ze zijn: actieve structuur, gedrag, passieve structuur, motivatie of samengesteld."@nl ;
+    skos:definition "An aspect classifies element types by what they are: active structure, behavior, passive structure, motivation, or composite."@en .
+
 am:BusinessLayer
     skos:definition "De bedrijfslaag beschrijft de producten en diensten voor klanten, gerealiseerd door bedrijfsprocessen van actoren en rollen."@nl ;
     skos:definition "The business layer describes the products and services offered to customers, realized by business processes performed by actors and roles."@en .
@@ -612,9 +616,21 @@ am:Collaboration
     skos:definition "Een samenwerking is een geheel van twee of meer actieve structuurelementen dat gezamenlijk gedrag uitvoert."@nl ;
     skos:definition "A collaboration represents an aggregate of two or more active structure elements that work together to perform collective behavior."@en .
 
+am:CollectiveBehaviorElement
+    skos:definition "Een collectief gedragselement is gedrag dat twee of meer actieve structuurelementen samen uitvoeren (in 3.2 een interactie)."@nl ;
+    skos:definition "A collective behavior element is behavior performed collectively by two or more active structure elements (an interaction in 3.2)."@en .
+
 am:Event
     skos:definition "Een gebeurtenis is een toestandsverandering."@nl ;
     skos:definition "An event represents a state change."@en .
+
+am:ExternalActiveStructureElement
+    skos:definition "Een extern actief structuurelement is een toegangspunt waarlangs gedrag beschikbaar is: een interface."@nl ;
+    skos:definition "An external active structure element is an access point through which behavior is made available: an interface."@en .
+
+am:ExternalBehaviorElement
+    skos:definition "Een extern gedragselement is gedrag dat naar buiten beschikbaar is: een dienst."@nl ;
+    skos:definition "An external behavior element is behavior made available to the environment: a service."@en .
 
 am:Folder
     skos:definition "Een map is een benoemde groep van concepten, views en andere mappen in de ordening van een model."@nl ;
@@ -627,6 +643,14 @@ am:Function
 am:ImplementationLayer
     skos:definition "De implementatie- en migratielaag beschrijft de verandering: werkpakketten, op te leveren resultaten en plateaus."@nl ;
     skos:definition "The implementation and migration layer describes change: work packages, deliverables, and plateaus."@en .
+
+am:InternalActiveStructureElement
+    skos:definition "Een intern actief structuurelement voert gedrag uit, zoals een actor, rol, component of knooppunt."@nl ;
+    skos:definition "An internal active structure element performs behavior, such as an actor, role, component, or node."@en .
+
+am:InternalBehaviorElement
+    skos:definition "Een intern gedragselement is gedrag dat een intern actief structuurelement uitvoert, zoals een proces of functie."@nl ;
+    skos:definition "An internal behavior element is behavior performed by an internal active structure element, such as a process or function."@en .
 
 am:Junction
     skos:definition "Een junction splitst of bundelt relaties van hetzelfde type."@nl ;
@@ -655,6 +679,10 @@ am:PhysicalLayer
 am:Process
     skos:definition "Een proces is een reeks gedragingen die een specifiek resultaat bereikt."@nl ;
     skos:definition "A process represents a sequence of behaviors that achieves a specific outcome."@en .
+
+am:Property
+    skos:definition "Een eigenschap is een naam met een waarde aan een concept, view of model."@nl ;
+    skos:definition "A property is a name with a value attached to a concept, view, or model."@en .
 
 am:Role
     skos:definition "Een rol is de verantwoordelijkheid om specifiek gedrag uit te voeren, waaraan een actor kan worden toegewezen."@nl ;
