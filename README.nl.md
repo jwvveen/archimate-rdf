@@ -26,6 +26,17 @@ browser deze repository (geregistreerd in
 `/profile-3.2`, `/views`, `/matrix`, `/matrix/plat`, `/skos`, `/alignments`,
 `/shapes`, `/shapes/matrix` en `/shapes/matrix-plat`.
 
+**Versies.** Elke module draagt `owl:versionInfo`, een `owl:versionIRI` met het
+releasenummer voor het modulepad (`https://w3id.org/archimate/0.5.1`,
+`https://w3id.org/archimate/0.5.1/matrix`, ...), `owl:priorVersion`, en
+`owl:backwardCompatibleWith` of `owl:incompatibleWith` de vorige release. Elke
+release is een git-tag `v<x.y.z>`, en een versie-IRI verwijst naar de module
+zoals die in die release getagd is. Term-IRI's blijven gelijk tussen releases.
+Versies volgen semantic versioning; het achtervoegsel `-concept` staat voor een
+concept. Een hoofdversie is elke wijziging waarna data die geldig was niet meer
+valideert, ook als er geen term verandert (bijvoorbeeld een ander
+relatiepatroon).
+
 **ArchiMate 4.0 is het hoofdwerk; 3.2 is een compatibiliteitsprofiel.**
 
 Tot versie 0.2.0 stonden deze termen onder `https://purl.org/archimate#`. Die

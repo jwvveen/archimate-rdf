@@ -26,7 +26,10 @@
     a owl:Ontology ;
     rdfs:label "ArchiMate views-module"@nl , "ArchiMate views module"@en ;
     owl:imports <https://w3id.org/archimate> ;
-    owl:versionInfo "0.5.0-concept" .
+    owl:versionInfo "0.5.1-concept" ;
+    owl:versionIRI <https://w3id.org/archimate/0.5.1/views> ;
+    owl:priorVersion <https://w3id.org/archimate/0.5.0/views> ;
+    owl:backwardCompatibleWith <https://w3id.org/archimate/0.5.0/views> .
 
 am:View a owl:Class ;
     rdfs:label "View"@nl , "View"@en ;

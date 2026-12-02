@@ -319,7 +319,10 @@ def genereer() -> str:
         "    a owl:Ontology ;",
         '    rdfs:label "ArchiMate SKOS-annotaties"@nl , "ArchiMate SKOS annotations"@en ;',
         '    dcterms:source "BegrippenXL-begrippenkader ArchiMate (www.begrippenxl.nl/archimate)" ;',
-        '    owl:versionInfo "0.5.0-concept" .',
+        '    owl:versionInfo "0.5.1-concept" ;',
+        '    owl:versionIRI <https://w3id.org/archimate/0.5.1/skos> ;',
+        '    owl:priorVersion <https://w3id.org/archimate/0.5.0/skos> ;',
+        '    owl:backwardCompatibleWith <https://w3id.org/archimate/0.5.0/skos> .',
         "",
     ]
 

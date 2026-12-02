@@ -121,7 +121,10 @@ def genereer() -> str:
         ' earlier ArchiMate ontologies in RDF."@en ;',
         *[f"    dcterms:references <{b['ontologie']}> ;" for b in BRONNEN.values()],
         "    owl:imports <https://w3id.org/archimate> ;",
-        '    owl:versionInfo "0.5.0-concept" .',
+        '    owl:versionInfo "0.5.1-concept" ;',
+        '    owl:versionIRI <https://w3id.org/archimate/0.5.1/alignments> ;',
+        '    owl:priorVersion <https://w3id.org/archimate/0.5.0/alignments> ;',
+        '    owl:backwardCompatibleWith <https://w3id.org/archimate/0.5.0/alignments> .',
         "",
     ]
     tellingen = []

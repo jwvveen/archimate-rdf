@@ -22,7 +22,10 @@
     a owl:Ontology ;
     rdfs:label "ArchiMate 3.2-profiel"@nl , "ArchiMate 3.2 profile"@en ;
     owl:imports <https://w3id.org/archimate> ;
-    owl:versionInfo "0.5.0-concept" .
+    owl:versionInfo "0.5.1-concept" ;
+    owl:versionIRI <https://w3id.org/archimate/0.5.1/profile-3.2> ;
+    owl:priorVersion <https://w3id.org/archimate/0.5.0/profile-3.2> ;
+    owl:backwardCompatibleWith <https://w3id.org/archimate/0.5.0/profile-3.2> .
 
 # --- Bedrijfslaag: opgegaan in laag-generieke typen ---
 

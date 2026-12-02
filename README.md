@@ -24,6 +24,16 @@ repository (registered in
 `/matrix`, `/matrix/plat`, `/skos`, `/alignments`, `/shapes`,
 `/shapes/matrix` and `/shapes/matrix-plat`.
 
+**Versions.** Every module carries `owl:versionInfo`, an `owl:versionIRI` with
+the release number in front of the module path (`https://w3id.org/archimate/0.5.1`,
+`https://w3id.org/archimate/0.5.1/matrix`, ...), `owl:priorVersion`, and
+`owl:backwardCompatibleWith` or `owl:incompatibleWith` the previous release.
+Each release is a git tag `v<x.y.z>`, and a version IRI resolves to the module
+as tagged in that release. Term IRIs stay the same across releases. Versions
+follow semantic versioning; the `-concept` suffix marks a draft. A major
+version is any change after which data that was valid no longer validates,
+also when no term changes (for example a different relationship pattern).
+
 **ArchiMate 4.0 is the main work; 3.2 is a compatibility profile.**
 
 Up to version 0.2.0 these terms lived under `https://purl.org/archimate#`.

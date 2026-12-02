@@ -65,7 +65,10 @@ def genereer() -> str:
         "    a owl:Ontology ;",
         f'    rdfs:label "ArchiMate {versie} relatiematrix"@nl , "ArchiMate {versie} relationship matrix"@en ;',
         f'    dcterms:source "{bron}" ;',
-        '    owl:versionInfo "0.5.0-concept" .',
+        '    owl:versionInfo "0.5.1-concept" ;',
+        '    owl:versionIRI <https://w3id.org/archimate/0.5.1/matrix> ;',
+        '    owl:priorVersion <https://w3id.org/archimate/0.5.0/matrix> ;',
+        '    owl:backwardCompatibleWith <https://w3id.org/archimate/0.5.0/matrix> .',
         "",
     ]
 

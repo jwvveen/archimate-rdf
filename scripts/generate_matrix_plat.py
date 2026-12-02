@@ -134,7 +134,10 @@ def main() -> int:
         "    a owl:Ontology ;",
         '    rdfs:label "ArchiMate-relatiematrix, platgeslagen"@nl ,',
         '               "ArchiMate relationship matrix, flattened"@en ;',
-        '    owl:versionInfo "0.5.0-concept" .',
+        '    owl:versionInfo "0.5.1-concept" ;',
+        '    owl:versionIRI <https://w3id.org/archimate/0.5.1/matrix/plat> ;',
+        '    owl:priorVersion <https://w3id.org/archimate/0.5.0/matrix/plat> ;',
+        '    owl:backwardCompatibleWith <https://w3id.org/archimate/0.5.0/matrix/plat> .',
         "",
     ]
     # Ook de drie overgebleven paden eruit. `?srcType rdfs:subClassOf* am:Concept`

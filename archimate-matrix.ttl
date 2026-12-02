@@ -13,7 +13,10 @@
     a owl:Ontology ;
     rdfs:label "ArchiMate 4.0 relatiematrix"@nl , "ArchiMate 4.0 relationship matrix"@en ;
     dcterms:source "ArchiMate 4 Specification, Appendix B.5 (pagina 139-145)" ;
-    owl:versionInfo "0.5.0-concept" .
+    owl:versionInfo "0.5.1-concept" ;
+    owl:versionIRI <https://w3id.org/archimate/0.5.1/matrix> ;
+    owl:priorVersion <https://w3id.org/archimate/0.5.0/matrix> ;
+    owl:backwardCompatibleWith <https://w3id.org/archimate/0.5.0/matrix> .
 
 amm:cell-ApplicationComponent-ApplicationComponent a am:MatrixCell ;
     am:sourceType am:ApplicationComponent ;
